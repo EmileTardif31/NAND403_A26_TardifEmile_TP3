@@ -302,3 +302,4 @@ def main():
         pass
     widget = RandomAnimationUI()
     widget.show()
+# correction

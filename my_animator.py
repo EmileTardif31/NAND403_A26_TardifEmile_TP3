@@ -82,3 +82,4 @@ def create_animation(
             cmds.setKeyframe(i, attribute="scaleZ", time=frame, value=random.randrange(scale_spin_minz, scale_spin_maxz))
 
     cmds.undoInfo(closeChunk=True) # ctrl z -------------------------------
+# correction
